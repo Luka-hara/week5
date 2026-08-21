@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Week 4 Tutorial - Angular Login App
 
 Simple Angular front-end with Home, Login and Profile (Account) pages, styled with Bootstrap.
@@ -82,3 +83,6 @@ ng serve
   is currently stored.
 - A "Log out" button in the nav clears `localStorage` and redirects to
   `/login`. It only appears when a user is logged in.
+=======
+# Week5
+>>>>>>> 69a12c33511c34674f5766ffd8c3a00d875279fe
